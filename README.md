@@ -93,4 +93,4 @@ This project is licensed under the [Mozilla Public License 2.0](LICENSE).
 
 ---
 
-<p align="center">Built README made with AI </p>
+<p align="center">README made with AI </p>
