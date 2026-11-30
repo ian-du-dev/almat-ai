@@ -1,5 +1,7 @@
 # Almat AI
 
+Group project made for Mark Cuban AI Bootcamp.
+
 <img src="frontend/logo.png" alt="Almat AI logo" width="200"/>
 
 [https://ian-du-dev.github.io/almat-ai/frontend](https://ian-du-dev.github.io/almat-ai/frontend)
@@ -91,4 +93,4 @@ This project is licensed under the [Mozilla Public License 2.0](LICENSE).
 
 ---
 
-<p align="center">Built by ALMAT Team, README made with AI </p>
+<p align="center">Built README made with AI </p>
